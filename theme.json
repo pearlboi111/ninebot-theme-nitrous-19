@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "nitrous_19",
+  "version": "2.3.0",
+  "minAppVersion": "1.7.0",
+  "name": "NITROUS · No.19",
+  "shortTag": "N2O",
+  "subtitle": "Don Toliver · 白昼耐力赛",
+  "description": "白色赛车大灯，背景与路面光轨在减速时转为冰蓝，稳速后渐回红色。支持呼吸、慢眨眼、透明导航与耐力赛计时栏。",
+  "author": "pearlboi",
+  "authorUrl": "https://github.com/pearlboi111",
+  "license": "UNLICENSED",
+  "appearance": "light",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "racing",
+    "navigation"
+  ],
+  "entryFile": "NitrousTheme.swift",
+  "entry": "drawNitrousTheme",
+  "assets": [
+    "assets/pitlane.jpg",
+    "assets/breath.jpg",
+    "assets/eyelids.png",
+    "assets/cooling.png"
+  ],
+  "capabilities": {
+    "reactive": true,
+    "navigation": true,
+    "mapBackdrop": false,
+    "continuousDynamic": true,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": false,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": [],
+  "preview": "preview.jpg"
+}
